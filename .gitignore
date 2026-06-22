@@ -1,0 +1,71 @@
+# ------------------------------
+# Jupyter Notebook
+# ------------------------------
+.ipynb_checkpoints/
+
+# ------------------------------
+# Python cache & compiled files
+# ------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ------------------------------
+# Virtual environments
+# ------------------------------
+.venv/
+venv/
+env/
+ENV/
+
+# ------------------------------
+# Environment variables (IMPORTANT)
+# ------------------------------
+.env
+
+# ------------------------------
+# Data files (optional - if large)
+# ------------------------------
+data/
+*.csv
+*.xlsx
+
+# If you WANT small dataset → comment above
+
+# ------------------------------
+# Model files (optional - if large)
+# ------------------------------
+*.pkl
+*.joblib
+*.h5
+*.model
+
+# ------------------------------
+# Logs & temp files
+# ------------------------------
+*.log
+tmp/
+temp/
+
+# ------------------------------
+# OS generated files
+# ------------------------------
+.DS_Store
+Thumbs.db
+
+# ------------------------------
+# IDE / Editor settings
+# ------------------------------
+.vscode/
+.idea/
+
+# ------------------------------
+# Streamlit specific
+# ------------------------------
+.streamlit/secrets.toml
+
+# ------------------------------
+# Misc
+# ------------------------------
+*.bak
+*.swp
